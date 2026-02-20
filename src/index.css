@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #C9B7B5;
+  --color-brand-primary: #7A645E;
+  --color-brand-accent-blue: #00BCD4;
+  --color-brand-accent-red: #E57373;
+  --color-brand-accent-green: #66BB6A;
+  --color-brand-text: #1A1A1A;
+  --color-brand-text-muted: #757575;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-text font-sans;
+  }
+}
+
+.shadow-card {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.shadow-input {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
